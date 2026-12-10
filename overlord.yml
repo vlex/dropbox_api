@@ -1,0 +1,10 @@
+# overlord.yml — repo metadata consumed by Overlord (https://github.com/clio/overlord).
+# Docs: https://github.com/clio/overlord/blob/master/README.md#using-overlord-on-your-repo
+
+tier: 1
+classification: library
+owners:
+  - itinoco
+team: library-platform
+slack_name: "#team-clio-library-engineering"
+backlog_url: https://linear.app/clio/team/LIB/all
