@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 #gemspec
 
-gem 'faraday', "0.8.11" 
+gem 'faraday', "2.15.1" 
 
 group :development do
   # Documentation
